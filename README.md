@@ -1,4 +1,4 @@
-# Avondcollege.nl
+# DFO Avondcollege
 
 Alle opleidingen van Bureau DFO in de avond (18.00 – 21.30 uur) op locaties in heel Nederland.
 
