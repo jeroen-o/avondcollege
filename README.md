@@ -1,6 +1,6 @@
 # DFO Avondcollege
 
-Alle opleidingen van Bureau DFO in de avond (18.00 – 21.30 uur) op locaties in heel Nederland.
+In één avond (19.15 – 21.15 uur) bij op wat er in jouw praktijk als financieel dienstverlener verandert. Het programma staat in de array `COLLEGES` in `index.html`.
 
 Standalone pagina: `index.html` (geen build-step, geen externe afhankelijkheden).
 
