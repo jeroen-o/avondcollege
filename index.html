@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DFO Avondcollege – opleidingen in de avond</title>
-<meta name="description" content="Alle opleidingen van Bureau DFO in de avond: van 18.00 tot 21.30 uur op locaties in heel Nederland.">
+<title>DFO Avondcollege – in één avond bij</title>
+<meta name="description" content="In één avond bij op wat er in jouw praktijk als financieel dienstverlener verandert. Van 19.15 tot 21.15 uur, maximaal twintig deelnemers per college.">
 <link rel="canonical" href="https://jeroen-o.github.io/avondcollege/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
@@ -15,17 +15,17 @@
 <meta property="og:site_name" content="DFO Avondcollege">
 <meta property="og:locale" content="nl_NL">
 <meta property="og:url" content="https://jeroen-o.github.io/avondcollege/">
-<meta property="og:title" content="DFO Avondcollege – opleidingen in de avond">
-<meta property="og:description" content="Alle opleidingen van Bureau DFO in de avond: van 18.00 tot 21.30 uur op locaties in heel Nederland.">
+<meta property="og:title" content="DFO Avondcollege – in één avond bij">
+<meta property="og:description" content="In één avond bij op wat er in jouw praktijk als financieel dienstverlener verandert. Van 19.15 tot 21.15 uur, maximaal twintig deelnemers per college.">
 <meta property="og:image" content="https://jeroen-o.github.io/avondcollege/og-image.jpg">
 <meta property="og:image:secure_url" content="https://jeroen-o.github.io/avondcollege/og-image.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DFO Avondcollege – alle opleidingen van Bureau DFO in de avond, 18.00 tot 21.30 uur">
+<meta property="og:image:alt" content="DFO Avondcollege – in één avond bij, 19.15 tot 21.15 uur, maximaal twintig deelnemers">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DFO Avondcollege – opleidingen in de avond">
-<meta name="twitter:description" content="Alle opleidingen van Bureau DFO in de avond: van 18.00 tot 21.30 uur op locaties in heel Nederland.">
+<meta name="twitter:title" content="DFO Avondcollege – in één avond bij">
+<meta name="twitter:description" content="In één avond bij op wat er in jouw praktijk als financieel dienstverlener verandert. Van 19.15 tot 21.15 uur, maximaal twintig deelnemers per college.">
 <meta name="twitter:image" content="https://jeroen-o.github.io/avondcollege/og-image.jpg">
 <style>
 :root{
@@ -162,6 +162,22 @@ footer .onder{border-top:1px solid rgba(255,255,255,.25);margin-top:26px;padding
   .quote{padding:20px 44px}
   nav{gap:14px}
 }
+
+.rij{grid-template-columns:1fr 120px 150px}
+.lead{font-size:16px;max-width:820px;margin:0 0 28px}
+.colleges{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.college{background:#fff;border:1px solid var(--rand);border-top:4px solid var(--blauw);padding:22px;display:flex;flex-direction:column;gap:8px}
+.college .wanneer{font-size:13px;font-weight:600;color:var(--blauw)}
+.college h3{font-size:18px}
+.college p{margin:0;font-size:14px}
+.college dl{margin:4px 0 8px;font-size:13px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.college dt{font-weight:600}.college dd{margin:0}
+.college .btn{margin-top:auto;align-self:flex-start}
+.volgt{background:#fff;border:1px dashed var(--blauw);padding:34px 26px;text-align:center}
+.volgt h3{color:var(--blauw);font-size:18px;margin-bottom:6px}
+.volgt p{margin:0 auto 16px;max-width:560px}
+@media (max-width:860px){.colleges{grid-template-columns:1fr}.rij{grid-template-columns:1fr auto}}
+@media (max-width:560px){.rij{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -174,12 +190,11 @@ footer .onder{border-top:1px solid rgba(255,255,255,.25);margin-top:26px;padding
     </div>
     <nav>
       <a href="#top">Home</a>
-      <a href="#waarom">Waarom in de avond</a>
-      <a href="#opleidingen">Opleidingen</a>
+      <a href="#waarom">Het avondcollege</a>
+      <a href="#programma">Programma</a>
       <a href="#locaties">Locaties</a>
-      <a href="#werkwijze">Zo werkt het</a>
       <a href="#aanmelden">Aanmelden</a>
-      <a href="https://www.dfo-opleidingen.nl/" target="_blank" rel="noopener">Opleidingsportaal DFO</a>
+      <a href="#opleidingen">DFO-opleidingen</a>
     </nav>
   </div>
 </header>
@@ -188,49 +203,85 @@ footer .onder{border-top:1px solid rgba(255,255,255,.25);margin-top:26px;padding
   <div class="wrap">
     <svg class="maan" viewBox="0 0 120 120" aria-hidden="true"><path d="M78 14a48 48 0 1 0 28 62A40 40 0 0 1 78 14z" fill="#F7D774"/><circle cx="24" cy="26" r="2" fill="#fff"/><circle cx="50" cy="12" r="1.5" fill="#fff"/><circle cx="104" cy="40" r="1.5" fill="#fff"/></svg>
     <h1>DFO Avondcollege</h1>
-    <p>Alle opleidingen van Bureau DFO, nu ook in de avond. Overdag gewoon aan het werk voor je klanten, 's avonds van 18.00 tot 21.30 uur bijleren op een locatie bij jou in de buurt.</p>
+    <p>In één avond bij op wat er in jouw praktijk als financieel dienstverlener verandert.</p>
     <div class="acties">
-      <a class="btn wit" href="#opleidingen">Bekijk alle opleidingen</a>
-      <a class="btn groen" href="#aanmelden">Meld je interesse aan</a>
+      <a class="btn wit" href="#programma">Bekijk het programma</a>
+      <a class="btn groen" href="#aanmelden">Meld je aan</a>
     </div>
   </div>
 </div>
 <div class="feiten">
-  <div><strong>18.00 – 21.30</strong><span>vaste avondtijden</span></div>
-  <div><strong id="aantal">–</strong><span>opleidingen van DFO</span></div>
-  <div><strong>Heel Nederland</strong><span>locaties door het hele land</span></div>
-  <div><strong>Na werktijd</strong><span>geen agenda vrijmaken overdag</span></div>
+  <div><strong>19.15 – 21.15</strong><span>in twee uur bij</span></div>
+  <div><strong>Max. 20</strong><span>deelnemers per college</span></div>
+  <div><strong>Eén thema</strong><span>per avond, uit de praktijk</span></div>
+  <div><strong>Tools &amp; modellen</strong><span>de volgende ochtend te gebruiken</span></div>
 </div>
 
 <section id="waarom">
   <div class="wrap">
-    <h2>Waarom leren in de avond?</h2>
-    <p class="sub">Dezelfde opleidingen en docenten als bij Bureau DFO, op een moment dat je kantoor gewoon open kan blijven.</p>
+    <h2>Bijblijven zonder dat het je een werkdag kost</h2>
+    <p class="lead">Wil je bijblijven zonder dat het je een werkdag kost? Het DFO Avondcollege brengt je in twee uur, van 19.15 tot 21.15 uur, volledig bij op een actueel thema. Met maximaal twintig deelnemers per college is er volop ruimte om vragen te stellen, ervaringen te delen en te sparren met vakgenoten.</p>
     <div class="kaarten">
       <div class="kaart">
         <div class="icoon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <h3>Geen omzetverlies overdag</h3>
-        <p>De colleges starten om 18.00 uur en zijn om 21.30 uur afgelopen. Klantafspraken en dossiers lopen overdag gewoon door.</p>
+        <h3>Wat verandert er?</h3>
+        <p>Elk avondcollege draait om één thema waar je als financieel dienstverlener in de praktijk direct mee te maken krijgt. Specialisten uit het vak vertellen je kort en krachtig wat er verandert en wat dat betekent voor je advisering en bemiddeling.</p>
       </div>
       <div class="kaart">
-        <div class="icoon"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-        <h3>Dicht bij huis of kantoor</h3>
-        <p>We plannen de avonden op locaties in heel Nederland. Geef je voorkeursregio door, dan plannen we daar waar de vraag is.</p>
+        <div class="icoon"><svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l4-4 3 3 5-6"/></svg></div>
+        <h3>Hoe voer je het door?</h3>
+        <p>Daarna gaan ze een stap verder: hoe voer je die verandering concreet door in jouw kantoor? Het doel is helder: een sterkere dienstverlening aan je klanten én groei van je omzet.</p>
       </div>
       <div class="kaart">
-        <div class="icoon"><svg viewBox="0 0 24 24"><path d="M3 8l9-4 9 4-9 4-9-4z"/><path d="M7 10.500V15c0 1.500 2.500 3 5 3s5-1.500 5-3v-4.500"/></svg></div>
-        <h3>Het volledige DFO-aanbod</h3>
-        <p>Hypotheken, schade, inkomen, leven &amp; pensioen, compliance en bedrijfsvoering: alle opleidingen uit het opleidingsportaal.</p>
+        <div class="icoon"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>Morgen al toepassen</h3>
+        <p>Waar mogelijk ga je naar huis met praktische tools en modellen die je de volgende ochtend al kunt gebruiken.</p>
       </div>
     </div>
-    <div class="quote">Overdag adviseren, 's avonds verdiepen</div>
+    <div class="quote">Overdag adviseren, 's avonds in twee uur bij</div>
   </div>
 </section>
 
-<section class="licht" id="opleidingen">
+<section class="licht" id="programma">
   <div class="wrap">
-    <h2>Alle opleidingen in de avond</h2>
-    <p class="sub">Kies een werkgebied of zoek direct op onderwerp. Meerdaagse opleidingen worden over meerdere avonden verdeeld.</p>
+    <h2>De eerstvolgende colleges</h2>
+    <p class="lead">Hieronder vind je de eerstvolgende colleges per avond, met het thema, de docenten en wat je aan het college overhoudt. Kies het onderwerp dat bij jouw praktijk past en meld je op tijd aan: vol is vol.</p>
+    <div id="colleges"></div>
+  </div>
+</section>
+
+<section id="locaties">
+  <div class="wrap">
+    <h2>Locaties in heel Nederland</h2>
+    <p class="sub">De avondcolleges worden verspreid over het land gepland. Geef bij je aanmelding je voorkeursregio op.</p>
+    <div class="regios" id="regios"></div>
+  </div>
+</section>
+
+<section class="licht" id="aanmelden">
+  <div class="wrap">
+    <h2>Meld je aan</h2>
+    <p class="sub">Vul het formulier in; je e-mailprogramma opent met een ingevulde aanmelding aan de afdeling Opleidingen van Bureau DFO.</p>
+    <form id="form">
+      <label>Naam<input name="naam" required autocomplete="name"></label>
+      <label>Kantoor<input name="kantoor" autocomplete="organization"></label>
+      <label>E-mailadres<input name="email" type="email" required autocomplete="email"></label>
+      <label>Telefoon<input name="tel" type="tel" autocomplete="tel"></label>
+      <label class="breed">Avondcollege<select name="college" id="selCol" required></select></label>
+      <label class="breed">Thema waar je interesse in hebt (optioneel)<input name="thema" placeholder="Bijv. hypotheken, schade, AOV, AI, compliance…"></label>
+      <label>Voorkeursregio<select name="regio" id="selRegio" required></select></label>
+      <label>Aantal deelnemers<input name="aantal" type="number" min="1" max="20" value="1" required></label>
+      <label class="breed">Opmerking<textarea name="opm" rows="3"></textarea></label>
+      <div class="breed"><button class="btn groen" type="submit">Aanmelding versturen</button></div>
+      <p class="melding" id="melding">Er worden geen gegevens op deze pagina opgeslagen.</p>
+    </form>
+  </div>
+</section>
+
+<section id="opleidingen">
+  <div class="wrap">
+    <h2>Meer verdieping? Het volledige DFO-opleidingsaanbod</h2>
+    <p class="sub">Wil je na een avondcollege dieper op een onderwerp ingaan? Bureau DFO biedt <span id="aantal"></span> trainingen, meerdaagse opleidingen en webinars. Aanmelden voor deze opleidingen gaat via het DFO-opleidingsportaal.</p>
     <div class="tegels" id="tegels"></div>
     <div class="filter">
       <input type="search" id="zoek" placeholder="Zoek op onderwerp, bijv. AOV, AI, Wwft, lijfrente…" aria-label="Zoek opleiding">
@@ -239,54 +290,14 @@ footer .onder{border-top:1px solid rgba(255,255,255,.25);margin-top:26px;padding
     </div>
     <p class="teller" id="teller"></p>
     <div class="lijst" id="lijst"></div>
-    <p class="noot">* Prijzen zijn de tarieven uit het DFO-opleidingsportaal (peildatum 27-11-2026) en gelden onder voorbehoud; het tarief voor de avonduitvoering kan afwijken. Startdata en locaties per opleiding: op aanvraag.</p>
-  </div>
-</section>
-
-<section id="locaties">
-  <div class="wrap">
-    <h2>Locaties in heel Nederland</h2>
-    <p class="sub">De avondcolleges worden verspreid over het land gepland. Geef bij je aanmelding je voorkeursregio op; bij voldoende belangstelling plannen we de opleiding daar in.</p>
-    <div class="regios" id="regios"></div>
-  </div>
-</section>
-
-<section class="licht" id="werkwijze">
-  <div class="wrap">
-    <h2>Zo werkt het</h2>
-    <p class="sub">In vier stappen naar jouw avondcollege.</p>
-    <div class="stappen">
-      <div class="stap"><b>Kies je opleiding</b><p>Zoek in het volledige aanbod en klik op ‘Avond aanvragen’.</p></div>
-      <div class="stap"><b>Geef je regio door</b><p>Laat weten in welke provincie je de opleiding het liefst volgt.</p></div>
-      <div class="stap"><b>Ontvang datum en locatie</b><p>Je krijgt een voorstel met avond(en), locatie en tarief.</p></div>
-      <div class="stap"><b>Start om 18.00 uur</b><p>Om 21.30 uur ga je naar huis met kennis die je morgen toepast.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="aanmelden">
-  <div class="wrap">
-    <h2>Meld je interesse aan</h2>
-    <p class="sub">Vul het formulier in; je e-mailprogramma opent met een ingevulde aanvraag aan de afdeling Opleidingen van Bureau DFO.</p>
-    <form id="form">
-      <label>Naam<input name="naam" required autocomplete="name"></label>
-      <label>Kantoor<input name="kantoor" autocomplete="organization"></label>
-      <label>E-mailadres<input name="email" type="email" required autocomplete="email"></label>
-      <label>Telefoon<input name="tel" type="tel" autocomplete="tel"></label>
-      <label class="breed">Opleiding<select name="opleiding" id="selOpl" required></select></label>
-      <label>Voorkeursregio<select name="regio" id="selRegio" required></select></label>
-      <label>Aantal deelnemers<input name="aantal" type="number" min="1" value="1" required></label>
-      <label class="breed">Opmerking<textarea name="opm" rows="3"></textarea></label>
-      <div class="breed"><button class="btn groen" type="submit">Aanvraag versturen</button></div>
-      <p class="melding" id="melding">Er worden geen gegevens op deze pagina opgeslagen.</p>
-    </form>
+    <p class="noot">* Tarieven uit het DFO-opleidingsportaal (peildatum 27-11-2026), onder voorbehoud. Actuele data, locaties en prijzen staan in het portaal.</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <div class="kol">
-      <div><h4>DFO Avondcollege</h4><p>Alle opleidingen van Bureau DFO in de avond, van 18.00 tot 21.30 uur, op locaties in heel Nederland.</p></div>
+      <div><h4>DFO Avondcollege</h4><p>In één avond, van 19.15 tot 21.15 uur, bij op wat er in jouw praktijk als financieel dienstverlener verandert.</p></div>
       <div><h4>Meer van DFO</h4><p><a href="https://www.dfo-opleidingen.nl/" target="_blank" rel="noopener">Opleidingsportaal DFO</a></p><p><a href="https://www.dfo-opleidingen.nl/portal-cursus/incompany-opleidingen" target="_blank" rel="noopener">Incompany workshops</a></p><p><a href="https://www2.dfobv.nl/" target="_blank" rel="noopener">Bureau DFO</a></p></div>
       <div><h4>Contact</h4><p>Afdeling Opleidingen Bureau DFO</p><p>Tel: <a href="tel:+31332580460">033 - 258 04 60</a></p><p>Mail: <a href="mailto:opleidingen@dfobv.nl">opleidingen@dfobv.nl</a></p></div>
     </div>
@@ -295,6 +306,10 @@ footer .onder{border-top:1px solid rgba(255,255,255,.25);margin-top:26px;padding
 </footer>
 
 <script>
+/* Programma: vul hier de colleges in. Voorbeeld:
+   {datum:'2027-01-19', plaats:'Hoevelaken', thema:'…', docenten:'…', opbrengst:'…', prijs:95}
+   Laat prijs weg als die nog niet bekend is: er staat dan "op aanvraag". */
+const COLLEGES = [];
 const OPLEIDINGEN = [{"n": "4-daagse opleiding Schade Zakelijk", "t": "Meerdaagse training", "w": "Schadeverzekeringen zakelijk", "p": 1047.5, "u": "schade-zakelijk"}, {"n": "7-daagse Schadebehandelaar financieel advieskantoor", "t": "Meerdaagse training", "w": "Schadeverzekeringen zakelijk", "p": 2095.0, "u": "schadebehandelaar-financieel-advieskantoor"}, {"n": "Actualiteitentraining Lijfrenten : wat speelt er momenteel allemaal?", "t": "Eendaagse training", "w": "Inkomen", "p": 235.0, "u": "basis-training-lijfrenten"}, {"n": "Basistraining AI voor hypotheekadviseurs: Praktisch en interactief met ChatGPT & CoPilot in 2026 (1 dagdeel, basis)", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 235.0, "u": "masterclass-ai-voor-hypotheekadviseurs-chatgpt-copilot"}, {"n": "Basistraining AI voor Medewerkers Schade Advieskantoren: Praktisch en Interactief met ChatGPT & Copilot in 2026 (1 dagdeel, basis)", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 235.0, "u": "basistraining-ai-schade-advieskantoren"}, {"n": "Cyberrisico", "t": "Eendaagse training", "w": "Schadeverzekeringen zakelijk", "p": 235.0, "u": "cyberrisico"}, {"n": "Cyberrisico - online", "t": "Webinar", "w": "Schadeverzekeringen zakelijk", "p": 99.75, "u": "cyberrisico-online"}, {"n": "De autoverzekering centraal", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier", "p": 195.0, "u": "de-autoverzekering-centraal"}, {"n": "De meest relevante clausules in polisvoorwaarden zakelijk", "t": "Eendaagse training", "w": "Schadeverzekeringen zakelijk", "p": 235.0, "u": "de-meest-relevante-clausules-in-polisvoorwaarden-zakelijk"}, {"n": "DFO Compliance: Het hele AFM vergunningentraject doorgenomen in een dagdeel", "t": "Eendaagse training", "w": "Compliance", "p": 282.5, "u": "dfo-compliance-het-hele-afm-vergunningentraject-doorgenomen-in-een-dagdeel"}, {"n": "Eendaagse: Verdiep je in beleggen & lijfrenteadvies (Incl. SEH en FFP PE-punten)", "t": "Eendaagse training", "w": "Leven & Pensioen", "p": 100.0, "u": "eendaagse-verdiep-je-in-beleggen-lijfrenteadvies-incl-seh-en-ffp-pe-punten"}, {"n": "Informatiebijeenkomst: invullen AFM Marktmonitor 2026", "t": "Eendaagse training", "w": "Compliance", "p": 125.0, "u": "informatiebijeenkomst-invullen-afm-marktmonitor-2025"}, {"n": "Jaarrekening lezen voor de financieel adviseur", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 235.0, "u": "jaarrekening-lezen-voor-de-financieel-adviseur"}, {"n": "Kwaliteit hypotheekadvies en dossiervorming workshop", "t": "Eendaagse training", "w": "Hypotheken", "p": 235.0, "u": "kwaliteit-hypotheekadvies-en-dossiervorming-workshop"}, {"n": "Leergang Hypothecair Planner", "t": "Meerdaagse training", "w": "Hypotheken", "p": 2400.0, "u": "leergang-hypothecair-planner"}, {"n": "Masterclass AI in de Adviespraktijk : Gespreksverslagen Hypotheken in 2026 (1 dagdeel, verdieping)", "t": "Eendaagse training", "w": "Hypotheken", "p": 235.0, "u": "masterclass-ai-in-de-adviespraktijk-verdieping-gespreksverslagen"}, {"n": "Masterclass AI in de Adviespraktijk: Basis AI & Gespreksverslagen Hypotheken in 2026 (hele dag, basis en verdieping)", "t": "Eendaagse training", "w": "Hypotheken", "p": 315.0, "u": "masterclass-ai-in-de-adviespraktijk-basis-ai-gespreksverslagen-hypotheken"}, {"n": "Masterclass AI voor Hypotheekadviseurs: Ga de Verdieping in met AI, Creëer en Automatiseer in 2026 (1 dagdeel, verdieping)", "t": "Eendaagse training", "w": "Hypotheken", "p": 235.0, "u": "masterclass-ga-de-verdieping-in-met-toepassingen-ai-creeer-en-automatiseer"}, {"n": "Masterclass AI voor Schade Advieskantoren: Ga de Verdieping in met AI, Creëer en Automatiseer in 2026 (1 dagdeel, verdieping)", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier", "p": 235.0, "u": "schade-ai-verdieping"}, {"n": "Masterclass: AI nazorg en onderhoud Hypotheken in 2026 | 1 (dagdeel, verdieping)", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 235.0, "u": "masterclass-ai-nazorg-en-onderhoud"}, {"n": "Module 1 Inleiding Zakelijk Financieren", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 275.0, "u": "module-1-inleiding-zakelijk-financieren"}, {"n": "Module 2 Opstellen van een Zakelijk Financieringsvoorstel met toelichting", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 275.0, "u": "module-2-opstellen-van-een-zakelijk-financieringsvoorstel-met-toelichting"}, {"n": "Module 3 Opstellen van een prognose en liquiditeitsbegroting", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 275.0, "u": "module-3-opstellen-van-een-prognose-en-liquiditeitsbegroting"}, {"n": "Opleiding particulier schade", "t": "Meerdaagse training", "w": "Schadeverzekeringen particulier", "p": 1147.5, "u": "opleiding-particulier-schade"}, {"n": "Opleiding Wwft & Sanctiewet", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 235.0, "u": "opleiding-wwft-sanctiewet"}, {"n": "ORV | Praktische training Impact van overlijden: Hoe kan jij als adviseur van waarde zijn met gerichte oplossingen", "t": "Eendaagse training", "w": "Leven & Pensioen", "p": 235.0, "u": "training-orv-maak-het-verschil-voor-je-klant"}, {"n": "Schade Boost dag", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier en zakelijk", "p": 310.0, "u": "schade-boost-dag"}, {"n": "training Digitale Weerbaarheid", "t": "Eendaagse training", "w": "Compliance", "p": 200.0, "u": "training-digitale-weerbaarheid"}, {"n": "Training ORV", "t": "Eendaagse training", "w": "Hypotheken", "p": 235.0, "u": "training-orv"}, {"n": "Training Wwft: wij helpen jou om moeilijke dingen makkelijker te maken", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 165.0, "u": "training-wwft-wij-helpen-jou-om-moeilijke-dingen-makkelijker-te-maken"}, {"n": "Training: AI voor schadebehandelaars Maak kennis met LegalMike", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier en zakelijk", "p": 125.0, "u": "training-ai-voor-schadebehandelaars-maak-kennis-met-legalmike"}, {"n": "Training: Bereken het toetsinkomen van een ondernemer voor zijn woning hypotheek", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 235.0, "u": "financiering-privewoning-van-de-ondernemer"}, {"n": "Training: Eigenwoningverleden correct toepassen met het Fiscaal Paspoort", "t": "Eendaagse training", "w": "Hypotheken", "p": 350.0, "u": "workshop-fiscaal-paspoort"}, {"n": "Tweedaagse training: Vergroot je advieskracht voor “senioren” met overwaarde", "t": "Meerdaagse training", "w": "Hypotheken", "p": 630.0, "u": "tweedaagse-training-vergroot-je-advieskracht-voor-senioren-met-overwaarde"}, {"n": "Van verplichting naar vakmanschap: AOV-advies in de praktijk", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier en zakelijk", "p": 205.0, "u": "training-aov-adviseren-over-het-grootste-financiele-risico-voor-ondernemers"}, {"n": "Verdiepingscursus Fiscaal Paspoort: van kunnen naar beheersen", "t": "Eendaagse training", "w": "Hypotheken", "p": 350.0, "u": "verdiepingscursus-fiscaal-paspoort-van-kunnen-naar-beheersen"}, {"n": "Verdiepingsworkshop Aansprakelijkheid in het verkeer", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier", "p": 235.0, "u": "art-185-wvw-aansprakelijkheid-in-het-verkeer"}, {"n": "Verdiepingsworkshop: bedrijfsregeling Directe schadeafhandeling (DSA)", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier en zakelijk", "p": 245.0, "u": "verdiepingsworkshop-bedrijfsregeling-directe-schadeafhandeling-dsa"}, {"n": "Webinar Aansprakelijkheid schade door (huis)dieren", "t": "Webinar", "w": "Schadeverzekeringen particulier en zakelijk", "p": 99.75, "u": "webinar-aansprakelijkheid-voor-huis-dieren"}, {"n": "Webinar Aansprakelijkheid voor schade veroorzaakt door kinderen", "t": "Webinar", "w": "Schadeverzekeringen particulier", "p": 99.75, "u": "webinar-aansprakelijkheid-voor-schade-veroorzaakt-door-kinderen"}, {"n": "Webinar Actualiteiten lijfrenten", "t": "Webinar", "w": "Leven & Pensioen", "p": 99.75, "u": "webinar-lijfrenten"}, {"n": "Webinar Actualiteiten Schade Particulier", "t": "Webinar", "w": "Schadeverzekeringen particulier en zakelijk", "p": 99.75, "u": "webinar-actualiteiten-schade-particulier"}, {"n": "Webinar Actualiteiten Schade Zakelijk", "t": "Webinar", "w": "Schadeverzekeringen zakelijk", "p": 99.75, "u": "webinar-actualiteiten-schade-zakelijk"}, {"n": "Webinar Actualiteiten voor financieel adviseurs", "t": "Webinar", "w": "Bedrijfsvoering", "p": 105.0, "u": "webinar-actualiteiten-en-visie-financieel-adviseur"}, {"n": "Webinar Art.185 WVW/Aansprakelijkheid in het verkeer", "t": "Webinar", "w": "Schadeverzekeringen particulier", "p": 99.75, "u": "webinar-art-185-wvw-aansprakelijkheid-in-het-verkeer"}, {"n": "Webinar Bedrijfsschade: Ken jij de ins en outs van de bedrijfsschadeverzekering?", "t": "Webinar", "w": "Schadeverzekeringen zakelijk", "p": 99.75, "u": "webinar-bedrijfsschade-ken-jij-de-ins-en-outs-van-de-bedrijfsschadeverzekering"}, {"n": "Webinar bestuurdersaansprakelijkheid", "t": "Webinar", "w": "Schadeverzekeringen zakelijk", "p": 99.75, "u": "webinar-bestuursdersaansprakelijkheid"}, {"n": "Webinar Buiten gerechtelijke kosten: BGK", "t": "Webinar", "w": "Schadeverzekeringen particulier en zakelijk", "p": 99.75, "u": "webinar-buiten-gerechtelijke-kosten-bgk"}, {"n": "Webinar Clausules zakelijke brandverzekering", "t": "Eendaagse training", "w": "Schadeverzekeringen zakelijk", "p": 195.0, "u": "training-clausules-zakelijke-brandverzekering"}, {"n": "Webinar Contra-expertise", "t": "Webinar", "w": "Schadeverzekeringen particulier en zakelijk", "p": 99.75, "u": "webinar-contra-expertise"}, {"n": "Webinar DSA: uitleg bedrijfsregeling Directe schadeafhandeling", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier en zakelijk", "p": 125.0, "u": "webinar-dsa-uitleg-bedrijfsregeling-directe-schadeafhandeling"}, {"n": "Webinar Elektrische steps", "t": "Webinar", "w": "Schadeverzekeringen particulier", "p": 99.75, "u": "step"}, {"n": "Webinar Fatbike", "t": "Webinar", "w": "Schadeverzekeringen particulier", "p": 99.75, "u": "webinar-fatbike"}, {"n": "Webinar samenloop en oneigenlijke samenloop", "t": "Webinar", "w": "Schadeverzekeringen particulier", "p": 99.75, "u": "webinar-samenloop-en-oneigenlijke-samenloop"}, {"n": "Webinar Aandachtspunten koop en verkoop portefeuilles en de waardering van Assurantieportefeuilles 2026", "t": "Webinar", "w": "Bedrijfsvoering", "p": 165.0, "u": "waardering-assurantieportefeuilles-online"}, {"n": "Workshop aansprakelijk zijn en/of voelen", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier en zakelijk", "p": 235.0, "u": "workshop-aansprakelijk-zijn-en-of-voelen"}, {"n": "Workshop Actualiteiten Aansprakelijkheid en Verkeer", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier en zakelijk", "p": 310.0, "u": "workshop-actualiteiten-aansprakelijkheid-en-verkeer"}, {"n": "Workshop AFM Leidraad hypotheekadvisering: stap voor stap uitgelegd", "t": "Eendaagse training", "w": "Compliance", "p": 205.0, "u": "workshop-afm-leidraad-stap-voor-stap-uitgelegd"}, {"n": "Workshop bedrijfsaansprakelijkheid/bedrijfsaansprakelijkheidsverzekering", "t": "Eendaagse training", "w": "Schadeverzekeringen zakelijk", "p": 310.0, "u": "workshop-bedrijfsaansprakelijkheid-bedrijfsaansprakelijkheidsverzekering"}, {"n": "Workshop bedrijfsvoering op orde", "t": "Eendaagse training", "w": "Compliance", "p": 225.0, "u": "workshop-bedrijfsvoering-op-orde"}, {"n": "Workshop Bestuurdersaansprakelijkheid", "t": "Eendaagse training", "w": "Bedrijfsvoering", "p": 235.0, "u": "bestuurdersaansprakelijkheid"}, {"n": "Workshop Complexe aansprakelijkheidsrisico’s Zakelijk Schade", "t": "Eendaagse training", "w": "Schadeverzekeringen zakelijk", "p": 245.0, "u": "complexe-aansprakelijkheidsrisicos"}, {"n": "Workshop Elektrische voertuigen regelgeving, schade en verzekeren", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier", "p": 245.0, "u": "workshop-elektrische-voertuigen-regelgeving-schade-en-verzekeren"}, {"n": "Workshop Generationele Vermogensoverdracht (eendaagse)", "t": "Eendaagse training", "w": "Hypotheken", "p": 310.0, "u": "workshop-generationele-vermogensoverdracht-eendaagse"}, {"n": "Workshop particuliere aansprakelijkheid/aansprakelijkheidsverzekering", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier", "p": 310.0, "u": "workshop-particuliere-aansprakelijkheid-aansprakelijkheidsverzekering"}, {"n": "Workshop Risicogericht adviseren van MKB bedrijven", "t": "Eendaagse training", "w": "Schadeverzekeringen zakelijk", "p": 310.0, "u": "workshop-risicogericht-adviseren-van-mkb-bedrijven"}, {"n": "Workshop schaderegeling verkeer: OVS", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier", "p": 245.0, "u": "workshop-schaderegeling-verkeer-ovs"}, {"n": "Workshop Verkeersrecht (basis)", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier", "p": 310.0, "u": "workshop-verkeersrecht-basis"}, {"n": "Workshop: leer valkuilen bij de aankoop van een woning snel herkennen", "t": "Eendaagse training", "w": "Hypotheken", "p": 235.0, "u": "workshop-leer-valkuilen-bij-de-aankoop-van-een-woning-snel-herkennen"}, {"n": "Workshop: Praktische uitleg over Artikel 185 WVW", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier", "p": 245.0, "u": "workshop-praktische-toepassingen-van-artikel-185-wvw"}, {"n": "Workshop: Risicogericht adviseren voor particulieren", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier", "p": 310.0, "u": "workshop-risicogericht-adviseren-voor-particulieren"}, {"n": "Workshop: Verplichte AOV in de adviespraktijk", "t": "Eendaagse training", "w": "Schadeverzekeringen particulier en zakelijk", "p": 175.0, "u": "workshop-verplichte-aov-in-de-adviespraktijk"}, {"n": "Workshop: zichtbaarheid en marketing speciaal voor hypotheekkantoren", "t": "Eendaagse training", "w": "Hypotheken", "p": 245.0, "u": "workshop-zichtbaarheid-en-marketing-speciaal-voor-hypotheekkantoren"}, {"n": "Zakelijk financieren voor het financieel advieskantoor", "t": "Meerdaagse training", "w": "Bedrijfsvoering", "p": 1075.0, "u": "zakelijk-financieren-voor-het-financieel-advieskantoor"}, {"n": "Zakelijk Financieren: kansen voor de financieel adviseur", "t": "Meerdaagse training", "w": "Bedrijfsvoering", "p": 800.0, "u": "zakelijk-financieren-kansen-voor-de-financieel-adviseur"}];
 const DFO = 'https://www.dfo-opleidingen.nl/cursus/';
 const MAIL = 'opleidingen@dfobv.nl';
@@ -305,47 +320,63 @@ const GROEPEN = [
   {id:'inkomen', naam:'Inkomen, Leven & Pensioen', test:w=>w==='Inkomen'||w==='Leven & Pensioen'},
   {id:'bedrijf', naam:'Bedrijfsvoering & Compliance', test:w=>w==='Bedrijfsvoering'||w==='Compliance'}
 ];
-const VORM = {'Eendaagse training':'Avondcollege op locatie','Meerdaagse training':'Meerdere avonden op locatie','Webinar':'Online avondwebinar'};
+const TYPEN = ['Eendaagse training','Meerdaagse training','Webinar'];
+const OP_DE_HOOGTE = 'Houd me op de hoogte van het programma';
 const euro = n => '€ ' + n.toLocaleString('nl-NL',{minimumFractionDigits:2,maximumFractionDigits:2});
-const esc = s => s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const $ = id => document.getElementById(id);
+const datum = d => { const x = new Date(d+'T12:00:00'); return isNaN(x) ? d : x.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); };
+const label = c => datum(c.datum) + ' – ' + c.thema + (c.plaats ? ' (' + c.plaats + ')' : '');
 let groep = '';
+
+$('colleges').innerHTML = COLLEGES.length
+  ? '<div class="colleges">' + COLLEGES.map((c,i)=>`
+    <article class="college">
+      <div class="wanneer">${esc(datum(c.datum))} · 19.15 – 21.15 uur${c.plaats?' · '+esc(c.plaats):''}</div>
+      <h3>${esc(c.thema)}</h3>
+      <dl>
+        <dt>Docenten</dt><dd>${esc(c.docenten||'worden nog bekendgemaakt')}</dd>
+        <dt>Dit houd je eraan over</dt><dd>${esc(c.opbrengst||'-')}</dd>
+        <dt>Prijs</dt><dd>${c.prijs!=null?euro(c.prijs):'op aanvraag'}</dd>
+      </dl>
+      <button class="btn" type="button" data-c="${i}">Aanmelden</button>
+    </article>`).join('') + '</div>'
+  : '<div class="volgt"><h3>Het programma volgt binnenkort</h3><p>De thema\'s, docenten en data van de eerstvolgende avondcolleges worden hier gepubliceerd. Laat je gegevens achter, dan hoor je het als eerste.</p><a class="btn groen" href="#aanmelden">Houd me op de hoogte</a></div>';
 
 $('aantal').textContent = OPLEIDINGEN.length;
 $('regios').innerHTML = REGIOS.map(r=>`<span>${r}</span>`).join('');
 $('selRegio').innerHTML = '<option value="">Kies een provincie…</option>' + REGIOS.map(r=>`<option>${r}</option>`).join('') + '<option>Geen voorkeur</option>';
-$('selOpl').innerHTML = '<option value="">Kies een opleiding…</option>' + OPLEIDINGEN.map(o=>`<option>${esc(o.n)}</option>`).join('');
+$('selCol').innerHTML = (COLLEGES.length ? '<option value="">Kies een avondcollege…</option>' + COLLEGES.map(c=>`<option>${esc(label(c))}</option>`).join('') : '') + `<option>${OP_DE_HOOGTE}</option>`;
 $('fWerk').innerHTML = '<option value="">Alle werkgebieden</option>' + [...new Set(OPLEIDINGEN.map(o=>o.w))].sort().map(w=>`<option>${esc(w)}</option>`).join('');
-$('fType').innerHTML = '<option value="">Alle typen</option>' + Object.keys(VORM).map(t=>`<option>${t}</option>`).join('');
+$('fType').innerHTML = '<option value="">Alle typen</option>' + TYPEN.map(t=>`<option>${t}</option>`).join('');
 $('tegels').innerHTML = GROEPEN.map(g=>`<button type="button" class="tegel" data-g="${g.id}"><b>${esc(g.naam)}</b><small>${OPLEIDINGEN.filter(o=>g.test(o.w)).length} opleidingen</small><span>Bekijk aanbod</span></button>`).join('');
 
 function toon(){
   const q = $('zoek').value.trim().toLowerCase(), w = $('fWerk').value, t = $('fType').value;
   const g = GROEPEN.find(x=>x.id===groep);
-  const res = OPLEIDINGEN.map((o,i)=>({o,i})).filter(({o}) =>
+  const res = OPLEIDINGEN.filter(o =>
     (!q || (o.n+' '+o.w).toLowerCase().includes(q)) && (!w || o.w===w) && (!t || o.t===t) && (!g || g.test(o.w)));
   $('teller').textContent = res.length + ' van ' + OPLEIDINGEN.length + ' opleidingen';
-  $('lijst').innerHTML = res.length ? res.map(({o,i})=>`
+  $('lijst').innerHTML = res.length ? res.map(o=>`
     <div class="rij">
-      <div><h3><a href="${DFO+o.u}" target="_blank" rel="noopener" title="Bekijk de inhoud in het DFO-opleidingsportaal">${esc(o.n)}</a></h3>
+      <div><h3><a href="${DFO+o.u}" target="_blank" rel="noopener">${esc(o.n)}</a></h3>
         <div class="meta"><span class="tag">${esc(o.w)}</span>${o.t}</div></div>
-      <div class="vorm">${VORM[o.t]}<br><span class="meta">18.00 – 21.30 uur</span></div>
       <div class="prijs">${o.p!=null?euro(o.p)+'*':'op aanvraag'}<small>DFO-tarief</small></div>
-      <button class="btn klein" type="button" data-i="${i}">Avond aanvragen</button>
+      <a class="btn klein" href="${DFO+o.u}" target="_blank" rel="noopener">Bekijk bij DFO</a>
     </div>`).join('') : '<div class="leeg">Geen opleidingen gevonden. Pas je zoekopdracht of filters aan.</div>';
   document.querySelectorAll('.tegel').forEach(b=>b.classList.toggle('actief', b.dataset.g===groep));
 }
 ['zoek','fWerk','fType'].forEach(id=>$(id).addEventListener('input',toon));
 $('tegels').addEventListener('click',e=>{const b=e.target.closest('.tegel'); if(!b) return; groep = groep===b.dataset.g ? '' : b.dataset.g; $('fWerk').value=''; toon();});
-$('lijst').addEventListener('click',e=>{const b=e.target.closest('button[data-i]'); if(!b) return; $('selOpl').selectedIndex = +b.dataset.i + 1; $('aanmelden').scrollIntoView(); $('form').naam.focus({preventScroll:true});});
+$('colleges').addEventListener('click',e=>{const b=e.target.closest('button[data-c]'); if(!b) return; $('selCol').selectedIndex = +b.dataset.c + 1; $('aanmelden').scrollIntoView(); $('form').naam.focus({preventScroll:true});});
 $('form').addEventListener('submit',e=>{
   e.preventDefault();
   const f = e.target, v = n => f[n].value.trim();
-  const tekst = ['Aanvraag DFO Avondcollege','',
-    'Opleiding: '+v('opleiding'),'Voorkeursregio: '+v('regio'),'Aantal deelnemers: '+v('aantal'),'Tijd: 18.00 - 21.30 uur','',
+  const tekst = ['Aanmelding DFO Avondcollege','',
+    'Avondcollege: '+v('college'),'Interesse in thema: '+(v('thema')||'-'),'Voorkeursregio: '+v('regio'),'Aantal deelnemers: '+v('aantal'),'',
     'Naam: '+v('naam'),'Kantoor: '+(v('kantoor')||'-'),'E-mail: '+v('email'),'Telefoon: '+(v('tel')||'-'),'',
     'Opmerking: '+(v('opm')||'-')].join('\n');
-  const url = 'mailto:'+MAIL+'?subject='+encodeURIComponent('Avondcollege: '+v('opleiding'))+'&body='+encodeURIComponent(tekst);
+  const url = 'mailto:'+MAIL+'?subject='+encodeURIComponent('DFO Avondcollege: '+v('college'))+'&body='+encodeURIComponent(tekst);
   $('melding').innerHTML = 'Je e-mailprogramma wordt geopend. Gebeurt er niets? <a href="'+url.replace(/"/g,'%22')+'">Klik hier</a> of mail naar '+MAIL+'.';
   window.location.href = url;
 });
